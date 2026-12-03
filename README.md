@@ -101,11 +101,11 @@ run by hand after ihasmail's weekly release. Nothing upgrades by itself afterwar
 | --- | --- |
 | 0.16.27 | Supported, and the default |
 | Other 0.16 releases | Not tested. `--stalwart-image` takes them, at your own risk |
-| 1.0 | Not supported. Its first-run setup changed, and this tool sets up 0.16 only |
+| 1.0 and newer | Not supported. Its first-run setup changed, and this tool sets up 0.16 only |
 
 The tool gets bug and security fixes. ihasmail itself supports Stalwart
-0.16.27 and 1.0, so a server this tool deploys can be moved to 1.0 later with
-Stalwart's own upgrade tool. If a Stalwart release would need more
+0.16.27 and 1.0 to 1.2, so a server this tool deploys can be moved to 1.x later
+with Stalwart's own upgrade tool. If a Stalwart release would need more
 than a bug fix here, the default stays on the last version that works, and
 this table says so.
 
